@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>ISAMM E-SPORTS</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a href="leaderboards.html">Leaderboards</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="form-section">
+    <h2>Tournament Registration</h2>
+    <form onsubmit="return submitForm()">
+        <label>Team Name</label>
+        <input type="text" required>
+
+        <label>Tournament</label>
+        <input type="text" id="tournamentField" required>
+
+        <label>Game</label>
+        <select>
+            <option>Valorant</option>
+            <option>CS2</option>
+            <option>League of Legends</option>
+            <option>Dota 2</option>
+            <option>Fortnite</option>
+            <option>Rocket League</option>
+            <option>Overwatch 2</option>
+        </select>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Region</label>
+        <select>
+            <option>Africa</option>
+            <option>Europe</option>
+            <option>Asia</option>
+            <option>North America</option>
+            <option>South America</option>
+        </select>
+
+        <button type="submit">Register</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Esports Arena</p>
+</footer>
+
+</body>
+</html>

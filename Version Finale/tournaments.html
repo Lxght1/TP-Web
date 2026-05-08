@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tournaments</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>ISAMM E-SPORTS</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a href="leaderboards.html">Leaderboards</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="tournaments">
+    <h2>Upcoming Tournaments</h2>
+
+    <input type="text" id="searchBar" placeholder="Search tournaments..." onkeyup="searchTournaments()">
+
+    <select id="filter" onchange="filterTournaments()">
+        <option value="all">All Games</option>
+        <option value="Valorant">Valorant</option>
+        <option value="CS2">CS2</option>
+        <option value="League of Legends">League of Legends</option>
+        <option value="Dota 2">Dota 2</option>
+        <option value="Fortnite">Fortnite</option>
+        <option value="Rocket League">Rocket League</option>
+        <option value="Overwatch 2">Overwatch 2</option>
+    </select>
+
+    <div class="grid">
+
+        <div class="card" data-game="Valorant">
+            <h3>Valorant Championship</h3>
+            <p>Date: July 25, 2026</p>
+            <p>Prize Pool: $5,000</p>
+            <p class="status open">Status: Open</p>
+            <button onclick="registerTournament('Valorant Championship')">Register</button>
+        </div>
+
+        <div class="card" data-game="CS2">
+            <h3>CS2 Global Clash</h3>
+            <p>Date: August 10, 2026</p>
+            <p>Prize Pool: $7,500</p>
+            <p class="status open">Status: Open</p>
+            <button onclick="registerTournament('CS2 Global Clash')">Register</button>
+        </div>
+
+        <div class="card" data-game="League of Legends">
+            <h3>LoL Summer Cup</h3>
+            <p>Date: August 20, 2026</p>
+            <p>Prize Pool: $10,000</p>
+            <p class="status open">Status: Open</p>
+            <button onclick="registerTournament('LoL Summer Cup')">Register</button>
+        </div>
+
+        <div class="card" data-game="Dota 2">
+            <h3>Dota 2 Invitational</h3>
+            <p>Date: September 5, 2026</p>
+            <p>Prize Pool: $12,000</p>
+            <p class="status open">Status: Open</p>
+            <button onclick="registerTournament('Dota 2 Invitational')">Register</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="past-tournaments">
+    <h2>Past Tournaments</h2>
+    <ul>
+        <li>Fortnite Battle Cup 2025 – Winner: Nova Esports</li>
+        <li>Rocket League Pro Series 2025 – Winner: Sky Strikers</li>
+        <li>Overwatch 2 League 2024 – Winner: Cyber Titans</li>
+    </ul>
+</section>
+
+<section class="rules">
+    <h2>Tournament Rules</h2>
+    <ul>
+        <li>All players must register before the deadline.</li>
+        <li>Unsportsmanlike conduct results in disqualification.</li>
+        <li>Teams must join matches on time.</li>
+        <li>Cheating leads to permanent bans.</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2026 Esports Arena</p>
+</footer>
+
+</body>
+</html>
